@@ -1,0 +1,17 @@
+[package]
+name = "nau_test"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Nautilus dependencies - using path references
+nautilus-mexc = { path = "../nautilus_trader/crates/adapters/mexc" }
+nautilus-live = { path = "../nautilus_trader/crates/live" }
+nautilus-common = { path = "../nautilus_trader/crates/common", features = ["live"] }
+nautilus-model = { path = "../nautilus_trader/crates/model" }
+nautilus-testkit = { path = "../nautilus_trader/crates/testkit" }
+
+# Standard dependencies
+tokio = { version = "1", features = ["full"] }
+dotenvy = "0.15"
+log = "0.4"
